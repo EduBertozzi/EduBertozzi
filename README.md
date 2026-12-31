@@ -11,11 +11,11 @@ I design and build web and mobile products in **React, Next.js, React Native and
 | Project | What it is | Stack |
 |---|---|---|
 | **[Hertz](https://hertz.app.br)** | Social network for rating albums. Winner of the Inatel Startups Award 2026 | React Native, Expo, TypeScript, Firebase |
-| **[Fecha o Mês](https://github.com/EduBertozzi/rpg-financeiro)** · [play](https://rpg-financeiro.vercel.app) | Real-time multiplayer game for personal finance classes, built as undergraduate research | React, Node.js, Prisma, Socket.io |
+| **[Fecha o Mês](https://rpg-financeiro.vercel.app)** | Real-time multiplayer game for personal finance classes, built as undergraduate research | React, Node.js, Prisma, Socket.io |
 | **[PoF Monitoring](https://github.com/EduBertozzi/pof-monitoring)** | Real-time monitoring of Power-over-Fiber systems. Paper at [Incitel 2026](https://inatel.br/incitel/) | C++, ESP32, JavaScript |
 | **[DEEP](https://deep.samarachecon.com.br)** | Digital magazine for a content creator, from design to publishing | Next.js, Supabase |
 | **[LivaLev](https://livalev.com.br)** | Website for a frozen meals brand | Next.js, Cloudflare |
-| **[Cifrador](https://github.com/EduBertozzi/cifrador)** | Turns any song into guitar chords, with the best capo position | Python, Go |
+| **Cifrador** | Turns any song into guitar chords, with the best capo position | Python, Go |
 
 ## Stack
 
