@@ -28,4 +28,6 @@ I design and build web and mobile products in **React, Next.js, React Native and
 
 I also write, produce and release my own songs.
 
+[![Now playing on Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=v4z4jaouj2n7o0ctpz9yf1kiz&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=4e51b1&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=v4z4jaouj2n7o0ctpz9yf1kiz&redirect=true)
+
 <a href="https://open.spotify.com/artist/2D0e0cN9KP1b2q2QddZ5ZM"><img src="https://img.shields.io/badge/Eduardo%20Bertozzi-Listen%20on%20Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen to Eduardo Bertozzi on Spotify" /></a>
